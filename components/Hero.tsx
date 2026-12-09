@@ -12,6 +12,7 @@ import {
   Globe,
   UserPlus,
   Users,
+  CreditCard,
 } from 'lucide-react';
 
 interface HeroProps {
@@ -139,7 +140,11 @@ export default function Hero({
                 </div>
                 <div className="flex items-center gap-2">
                   <Users className="w-3.5 h-3.5 text-[#5E35B1] shrink-0" />
-                  <span>{isAr ? 'فردي أو في مجموعة (اختر الأنسب لك)' : 'Individual or Group (choose the best one)'}</span>
+                  <span>
+                    {isAr
+                      ? 'فردي (99€) أو في مجموعة (50€)'
+                      : 'Individual (€99) or In Group (€50)'}
+                  </span>
                 </div>
                 <div className="flex items-center gap-2">
                   <Globe className="w-3.5 h-3.5 text-[#2E7D32] shrink-0" />
@@ -207,6 +212,13 @@ export default function Hero({
                 <div className="flex items-center gap-2">
                   <Globe className="w-3.5 h-3.5 text-[#5E35B1] shrink-0" />
                   <span>{isAr ? 'المكان: عن بُعد' : 'Place: Remote'}</span>
+                </div>
+                <div className="flex items-center gap-2">
+                  <CreditCard className="w-3.5 h-3.5 text-[#FF5B79] shrink-0" />
+                  <span>
+                    {isAr ? 'السعر: ' : 'Price: '}
+                    <span dir="ltr" className="inline-block font-bold text-slate-900">€50</span>
+                  </span>
                 </div>
               </div>
             </div>

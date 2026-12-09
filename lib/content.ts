@@ -266,7 +266,7 @@ export const content: Record<Language, {
           sessionsSub: "per week, 1 hour each",
           practice: "100%",
           practiceSub: "hands-on practice and projects",
-          pricing: "Individual or Group",
+          pricing: "€99 Individual · €50 Group",
           pricingSub: "You can choose the best one for you",
         },
         whoIsItFor: {
@@ -361,7 +361,7 @@ export const content: Record<Language, {
         pricingAndRegistration: {
           title: "Options and payment",
           pricingTitle: "Training Options & Payment",
-          pricingType: "Individual or Group",
+          pricingType: "Individual €99 · Group €50",
           pricingSub: "You can choose the best one for you",
           howToPayTitle: "Accepted Payment Companies",
           howToPayText: "Pay directly with PayPal or contact us on WhatsApp to pay via bank transfer or cash agencies.",
@@ -385,6 +385,8 @@ export const content: Record<Language, {
           sessionsSub: "hands-on practice",
           practice: "100%",
           practiceSub: "hands-on practice",
+          pricing: "€50",
+          pricingSub: "Complete 5-session course",
         },
         whoIsItFor: {
           title: "Who is it for?",
@@ -575,7 +577,7 @@ export const content: Record<Language, {
           sessionsSub: "في الأسبوع، ساعة لكل جلسة",
           practice: "100%",
           practiceSub: "تطبيق عملي ومشاريع",
-          pricing: "فردي أو مجموعة",
+          pricing: "99€ فردي · 50€ مجموعة",
           pricingSub: "يمكنك اختيار الخطة الأنسب لك",
         },
         whoIsItFor: {
@@ -670,7 +672,7 @@ export const content: Record<Language, {
         pricingAndRegistration: {
           title: "الخيارات وطرق الدفع",
           pricingTitle: "الخطط والأداء",
-          pricingType: "تكوين فردي أو في مجموعة",
+          pricingType: "فردي 99€ · في مجموعة 50€",
           pricingSub: "يمكنك اختيار الخطة الأنسب لك",
           howToPayTitle: "شركات ووسائل الدفع المقبولة",
           howToPayText: "ادفع مباشرة عبر باي بال أو تواصل معنا عبر واتساب للدفع عبر التحويل البنكي أو وكالات تحويل الأموال.",
@@ -694,6 +696,8 @@ export const content: Record<Language, {
           sessionsSub: "تطبيق عملي",
           practice: "100%",
           practiceSub: "تطبيق عملي",
+          pricing: "50€",
+          pricingSub: "الدورة الكاملة (5 جلسات)",
         },
         whoIsItFor: {
           title: "لمن هذه الدورة؟",

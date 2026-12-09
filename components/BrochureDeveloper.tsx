@@ -356,15 +356,31 @@ export default function BrochureDeveloper({
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-12 gap-4 mb-6">
-            {/* Individual or Group plan card */}
-            <div className="md:col-span-5 bg-[#FCE4EC] border-2 border-[#F8BBD0] text-[#880E4F] rounded-2xl p-6 flex flex-col justify-center">
-              <span className="text-2xl mb-1.5 block">👥</span>
-              <span className="text-xl sm:text-2xl font-black block text-[#880E4F]">
-                {course.pricingAndRegistration.pricingType}
-              </span>
-              <span className="text-xs text-[#AD1457] font-semibold mt-1.5 block">
-                {course.pricingAndRegistration.pricingSub}
-              </span>
+            {/* Individual (€99) or Group (€50) plan card */}
+            <div className="md:col-span-5 bg-[#FCE4EC] border-2 border-[#F8BBD0] text-[#880E4F] rounded-2xl p-5 sm:p-6 flex flex-col justify-between gap-3">
+              <div>
+                <span className="text-xs font-bold text-[#AD1457] block mb-2">
+                  {course.pricingAndRegistration.pricingSub}
+                </span>
+                <div className="space-y-2">
+                  <div className="flex items-center justify-between bg-white/90 border border-[#F8BBD0] rounded-xl px-3.5 py-2.5">
+                    <span className="text-xs sm:text-sm font-bold text-slate-900">
+                      {dict.modal.planIndividual}
+                    </span>
+                    <span dir="ltr" className="text-sm sm:text-base font-black text-[#FF5B79]">
+                      €99
+                    </span>
+                  </div>
+                  <div className="flex items-center justify-between bg-white/90 border border-[#F8BBD0] rounded-xl px-3.5 py-2.5">
+                    <span className="text-xs sm:text-sm font-bold text-slate-900">
+                      {dict.modal.planGroup}
+                    </span>
+                    <span dir="ltr" className="text-sm sm:text-base font-black text-[#5E35B1]">
+                      €50
+                    </span>
+                  </div>
+                </div>
+              </div>
             </div>
 
             {/* Supported Payment Companies Logos */}

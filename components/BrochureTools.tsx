@@ -120,44 +120,57 @@ export default function BrochureTools({
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-3.5">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3.5">
             {/* 5 sessions, 1h30 per each */}
-            <div className="bg-[#EDE7F6] border border-[#D1C4E9] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5">
-              <span className="text-2xl sm:text-3xl shrink-0">📅</span>
+            <div className="bg-[#EDE7F6] border border-[#D1C4E9] rounded-2xl p-4 flex flex-col justify-between">
+              <span className="text-2xl mb-1.5">📅</span>
               <div>
                 <span className="block text-base sm:text-lg font-black text-[#4A148C]">
                   {course.atAGlance.duration}
                 </span>
-                <span className="text-xs sm:text-sm text-[#5E35B1] font-medium">
+                <span className="text-xs text-[#5E35B1] font-medium">
                   {course.atAGlance.durationSub}
                 </span>
               </div>
             </div>
 
             {/* 100% hands-on practice */}
-            <div className="bg-[#FFF9C4] border border-[#FFF59D] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5">
-              <span className="text-2xl sm:text-3xl shrink-0">🛠️</span>
+            <div className="bg-[#FFF9C4] border border-[#FFF59D] rounded-2xl p-4 flex flex-col justify-between">
+              <span className="text-2xl mb-1.5">🛠️</span>
               <div>
                 <span className="block text-base sm:text-lg font-black text-[#F57F17]">
                   {course.atAGlance.practice}
                 </span>
-                <span className="text-xs sm:text-sm text-[#F57F17] font-medium">
+                <span className="text-xs text-[#F57F17] font-medium">
                   {course.atAGlance.practiceSub}
                 </span>
               </div>
             </div>
 
             {/* Place: Remote */}
-            <div className="bg-[#E8F5E9] border border-[#C8E6C9] rounded-2xl p-4 sm:p-5 flex items-center gap-3.5">
-              <div className="w-10 h-10 rounded-xl bg-white/80 flex items-center justify-center shrink-0">
+            <div className="bg-[#E8F5E9] border border-[#C8E6C9] rounded-2xl p-4 flex flex-col justify-between">
+              <div className="w-9 h-9 rounded-xl bg-white/80 flex items-center justify-center mb-1.5">
                 <Globe className="w-5 h-5 text-[#2E7D32]" />
               </div>
               <div>
                 <span className="block text-base sm:text-lg font-black text-[#1B5E20]">
                   {course.remoteFormat?.tag || (isAr ? 'عن بُعد' : 'Remote')}
                 </span>
-                <span className="text-xs sm:text-sm text-[#2E7D32] font-medium">
+                <span className="text-xs text-[#2E7D32] font-medium">
                   {isAr ? 'تكوين مباشر 100%' : '100% live remote'}
+                </span>
+              </div>
+            </div>
+
+            {/* Price: €50 */}
+            <div className="bg-[#FCE4EC] border border-[#F8BBD0] rounded-2xl p-4 flex flex-col justify-between">
+              <span className="text-2xl mb-1.5">💳</span>
+              <div>
+                <span dir="ltr" className="block text-base sm:text-lg font-black text-[#880E4F] rtl:text-right">
+                  {course.atAGlance.pricing || '€50'}
+                </span>
+                <span className="text-xs text-[#AD1457] font-medium">
+                  {course.atAGlance.pricingSub}
                 </span>
               </div>
             </div>

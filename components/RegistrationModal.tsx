@@ -15,11 +15,14 @@ interface RegistrationModalProps {
 }
 
 const PAYPAL_DEVELOPER_INDIVIDUAL_URL =
-  process.env.NEXT_PUBLIC_PAYPAL_DEVELOPER_INDIVIDUAL_URL || 'https://www.paypal.com/';
+  process.env.NEXT_PUBLIC_PAYPAL_DEVELOPER_INDIVIDUAL_URL ||
+  'https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-8B50762466522201RNMMXWHY';
 const PAYPAL_DEVELOPER_GROUP_URL =
-  process.env.NEXT_PUBLIC_PAYPAL_DEVELOPER_GROUP_URL || 'https://www.paypal.com/';
+  process.env.NEXT_PUBLIC_PAYPAL_DEVELOPER_GROUP_URL ||
+  'https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-55875316P40757831NMMX3SI';
 const PAYPAL_TOOLS_URL =
-  process.env.NEXT_PUBLIC_PAYPAL_TOOLS_URL || 'https://www.paypal.com/';
+  process.env.NEXT_PUBLIC_PAYPAL_TOOLS_URL ||
+  'https://www.paypal.com/ncp/payment/27675WJRHKVXC';
 
 export default function RegistrationModal({
   isOpen,
@@ -134,7 +137,7 @@ export default function RegistrationModal({
               </div>
 
               <div className="space-y-2.5">
-                {/* Individual PayPal Plan Button */}
+                {/* Individual PayPal Plan Button (€99) */}
                 <a
                   href={PAYPAL_DEVELOPER_INDIVIDUAL_URL}
                   target="_blank"
@@ -147,10 +150,15 @@ export default function RegistrationModal({
                     </span>
                     <span>{dict.modal.payIndividual}</span>
                   </span>
-                  <ExternalLink className="w-4 h-4 text-[#FF5B79] shrink-0" />
+                  <span className="flex items-center gap-2 shrink-0">
+                    <span dir="ltr" className="px-2.5 py-0.5 rounded-full bg-[#FCE4EC] text-[#880E4F] text-xs font-black">
+                      €99
+                    </span>
+                    <ExternalLink className="w-4 h-4 text-[#FF5B79]" />
+                  </span>
                 </a>
 
-                {/* In Group PayPal Plan Button */}
+                {/* In Group PayPal Plan Button (€50) */}
                 <a
                   href={PAYPAL_DEVELOPER_GROUP_URL}
                   target="_blank"
@@ -163,7 +171,12 @@ export default function RegistrationModal({
                     </span>
                     <span>{dict.modal.payGroup}</span>
                   </span>
-                  <ExternalLink className="w-4 h-4 text-[#5E35B1] shrink-0" />
+                  <span className="flex items-center gap-2 shrink-0">
+                    <span dir="ltr" className="px-2.5 py-0.5 rounded-full bg-[#EDE7F6] text-[#4A148C] text-xs font-black">
+                      €50
+                    </span>
+                    <ExternalLink className="w-4 h-4 text-[#5E35B1]" />
+                  </span>
                 </a>
               </div>
             </div>
@@ -179,7 +192,12 @@ export default function RegistrationModal({
                   <CreditCard className="w-4 h-4 shrink-0" />
                   <span>{dict.modal.payTools}</span>
                 </span>
-                <ExternalLink className="w-4 h-4 shrink-0" />
+                <span className="flex items-center gap-2 shrink-0">
+                  <span dir="ltr" className="px-2.5 py-0.5 rounded-full bg-white text-[#FF5B79] text-xs font-black">
+                    €50
+                  </span>
+                  <ExternalLink className="w-4 h-4 shrink-0" />
+                </span>
               </a>
             </div>
           )}
