@@ -1,0 +1,6 @@
+{
+  "name": "IA Academy - AI Developer & AI Tools Courses",
+  "description": "Modern bilingual portal for 100% remote live AI Developer and AI Tools training courses. Master artificial intelligence with hands-on live training in English and Arabic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
